@@ -1,5 +1,5 @@
 /*
-See LICENSE folder for this sample’s licensing information.
+See the LICENSE.txt file for this sample’s licensing information.
 
 Abstract:
 The principal class of the extension that implements the `INShareFocusStatusIntentHandling` protocol to receive Focus status updates.

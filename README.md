@@ -12,7 +12,7 @@ Communication notifications have a distinct user experience that features promin
 
 ## Configure the Sample Code Project
 
-This sample runs on physical devices in order to meet requirements for push notifications and the Notification Service Extension. The Notification Service Extension modifies a notification's content before it's displayed on the user's device. To learn more about Notification Service Extensions, see [Modifying Content in Newly Delivered Notifications](https://developer.apple.com/documentation/usernotifications/modifying_content_in_newly_delivered_notifications).
+This sample runs on physical devices in order to meet requirements for push notifications and the Notification Service Extension. The Notification Service Extension modifies a notification's content before it's displayed on the user's device. To learn more about Notification Service Extensions, see [Modifying Content in Newly Delivered Notifications](https://developer.apple.com/documentation/usernotifications/modifying-content-in-newly-delivered-notifications).
 
 Begin by configuring the iOS target to include your development team and a [bundle identifier](https://developer.apple.com/account/resources/identifiers/bundleId/). The bundle identifier must support the following capabilities:
 - Push notifications
